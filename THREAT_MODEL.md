@@ -411,7 +411,40 @@ Final output
 
 ---
 
-## 16. Security Assumptions
+
+## 16. Post-Quantum Cryptography Considerations
+
+### 16.1 The quantum threat landscape
+
+Cryptographically relevant quantum computers, if ever built at scale, would fundamentally break public-key cryptographic algorithms. Shor's algorithm would compromise RSA and elliptic-curve cryptography (ECDH, ECDSA), which currently underpin TLS, VPNs, and most digital communication. This has driven the U.S. NIST to standardize post-quantum algorithms such as ML-KEM (FIPS 203), ML-DSA (FIPS 204), and SLH-DSA (FIPS 205).
+
+Symmetric cryptography is affected far less severely. Grover's algorithm provides at most a quadratic speedup for brute-force key search, effectively halving the security level of a symmetric cipher. AES-256, with a 256-bit key, therefore retains an effective security level of approximately 128 bits against a quantum adversary — which remains within contemporary security recommendations.
+
+### 16.2 Position of S-File-Encryptor
+
+S-File-Encryptor uses **no public-key cryptography anywhere**. All encryption keys are derived locally from the user's password via Argon2id (V2) or PBKDF2-HMAC-SHA256 (V1), and all file encryption is performed with AES-256.
+
+Consequently:
+
+- **Shor's algorithm does not apply.** There is no RSA key, no elliptic-curve key exchange, and no digital signature to break. The attack surface targeted by quantum computers is simply absent from the application's design.
+- **AES-256 remains adequate under Grover.** With an effective strength of ~128 bits against quantum search, AES-256 is considered quantum-resistant for the foreseeable future.
+- **"Harvest now, decrypt later" has reduced impact.** This attack pattern — recording encrypted traffic today to decrypt it once quantum computers mature — targets communications protected by public-key key exchange. Files encrypted locally with a strong password do not involve a key exchange step that could retroactively compromise the content, provided the password itself is strong and was never transmitted or shared insecurely.
+
+### 16.3 Legacy V1 files
+
+V1 files (AES-256-CBC + HMAC-SHA256, PBKDF2 with 100,000 iterations) also rely exclusively on symmetric cryptography and are likewise unaffected by Shor's algorithm. However, the weaker key-derivation function of V1 means these files offer a smaller margin against offline password-guessing attacks by any adversary, classical or quantum.
+
+**Recommendation:** users holding V1 files should decrypt them and re-encrypt with the V2 format to benefit from Argon2id's superior resistance to offline brute-force attacks.
+
+### 16.4 Why no ML-KEM / Kyber adoption
+
+Post-quantum key encapsulation mechanisms such as ML-KEM exist to replace public-key key exchange. S-File-Encryptor performs no key exchange of any kind, so there is nothing to replace. Adding ML-KEM would introduce native-library complexity, a larger attack surface, and additional failure modes without providing any security benefit within the application's password-based model.
+
+Should a future version introduce public-key features (for example, recipient-key based file sharing), hybrid key agreement combining ML-KEM with a classical algorithm will be evaluated at that time.
+
+---
+
+## 17. Security Assumptions
 
 The security model assumes:
 
@@ -427,7 +460,7 @@ If these assumptions are violated, the security guarantees may be reduced or eli
 
 ---
 
-## 17. Security Limitations
+## 18. Security Limitations
 
 No application can guarantee absolute security.
 
@@ -446,7 +479,7 @@ The application should therefore be considered one component of a broader securi
 
 ---
 
-## 18. Security Philosophy
+## 19. Security Philosophy
 
 S-File-Encryptor follows several principles:
 
@@ -462,7 +495,7 @@ S-File-Encryptor follows several principles:
 
 ---
 
-## 19. Reporting Security Issues
+## 20. Reporting Security Issues
 
 If you discover a potential security vulnerability in S-File-Encryptor, please report it responsibly.
 
@@ -478,7 +511,7 @@ Please avoid publicly disclosing a vulnerability before there has been an opport
 
 ---
 
-## 20. Conclusion
+## 21. Conclusion
 
 S-File-Encryptor is designed to protect encrypted files primarily against unauthorized access, offline analysis, and unauthorized modification when the attacker does not possess the correct password and does not have complete control of the device.
 
