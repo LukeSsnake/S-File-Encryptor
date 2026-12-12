@@ -36,6 +36,7 @@ S-File-Encryptor provides a collection of tools for file privacy, security, inte
 
 - Password-based file and folder encryption.
 - AES-256-GCM encryption with Argon2id key derivation (V2).
+- Quantum-resistant by design (no RSA/ECC, only symmetric cryptography) — see the [post-quantum analysis](THREAT_MODEL.md#16-post-quantum-cryptography-considerations) in the Threat Model.
 - Backward compatibility with legacy V1 encrypted files.
 - Authentication verification before decrypted data is saved.
 - Biometric authentication support.
