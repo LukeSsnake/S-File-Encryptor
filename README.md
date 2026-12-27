@@ -19,12 +19,16 @@ All file operations are performed locally on the device.
   <a href="https://play.google.com/store/apps/details?id=com.lukestudio.fileencryptor2">
     <img
       src="https://play.google.com/intl/en_us/badges/static/images/badges/pt-br_badge_web_generic.png"
-      alt="Available on Google Play"
+      alt="Disponível no Google Play"
       height="80">
   </a>
+  <a href="https://f-droid.org/packages/com.lukestudio.fileencryptor2">
+    <img
+      src="https://f-droid.org/badge/get-it-on.png"
+      alt="Get it on F-Droid"
+      height="60">
+  </a>
 </p>
-
-[![Get it on F-Droid](https://f-droid.org/badge/get-it-on.png)](https://f-droid.org/packages/com.lukestudio.fileencryptor2)
 
 Latest APK: [GitHub Releases](https://github.com/LukeSsnake/S-File-Encryptor/releases).
 
