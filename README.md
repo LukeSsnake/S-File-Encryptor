@@ -26,7 +26,7 @@ All file operations are performed locally on the device.
     <img
       src="https://f-droid.org/badge/get-it-on.png"
       alt="Get it on F-Droid"
-      height="60">
+      height="80">
   </a>
 </p>
 
