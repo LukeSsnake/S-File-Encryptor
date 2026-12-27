@@ -24,6 +24,8 @@ All file operations are performed locally on the device.
   </a>
 </p>
 
+[![Get it on F-Droid](https://f-droid.org/badge/get-it-on.png)](https://f-droid.org/packages/com.lukestudio.fileencryptor2)
+
 Latest APK: [GitHub Releases](https://github.com/LukeSsnake/S-File-Encryptor/releases).
 
 See [CHANGELOG](CHANGELOG.md) for version history.
