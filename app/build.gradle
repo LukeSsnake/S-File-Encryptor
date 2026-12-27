@@ -24,8 +24,8 @@ android {
         applicationId 'com.lukestudio.fileencryptor2'
         minSdk 23
         targetSdk 36
-        versionCode 42
-        versionName '3.2.1'
+        versionCode 43
+        versionName '3.2.2'
     }
 
     signingConfigs {
