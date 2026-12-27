@@ -1,88 +1,88 @@
-S-File-Encryptor is an open-source Android app for local file privacy and security. It combines file encryption, metadata removal, secure deletion, integrity verification and a hexadecimal editor — all in one lightweight, offline tool.
+File encryption and decryption with AES-256-GCM
 
-⸻
+An app designed to protect your files using strong encryption, with open-source code and additional security and privacy tools.
 
-🔒 ENCRYPTION & DECRYPTION
+🔐 ALGORITHM
 
-Protect your files and folders with strong, modern cryptography:
+• AES-256-GCM + Argon2id:
+Authenticated encryption with key derivation resistant to brute-force attacks.
 
-• AES-256-GCM authenticated encryption with Argon2id key derivation (V2 format)
-• Password-based encryption — no account, no cloud, no server
-• Streaming I/O lets you encrypt large files without exhausting memory
-• Authentication is always verified before decrypted data is written, protecting against tampered files
-• Backward compatibility with legacy V1 encrypted files
-• Biometric unlock (fingerprint) backed by the Android Keystore
+📁 FILES AND FOLDERS
 
-⸻
+• Encrypt any type of file: photos, videos, documents, spreadsheets, and much more.
 
-🧹 METADATA REMOVAL
+• Encrypt entire folders at once, protecting multiple files in a single operation.
 
-Files can carry hidden identifying information. S-File-Encryptor strips it while keeping your content intact:
+☁️🔒 SECURITY ANYWHERE
 
-• EXIF metadata removal from images (orientation preserved)
-• OOXML sanitization for Office documents (docx and friends)
-• PNG, WebP and GIF metadata validation
-• PDF thumbnail and metadata cleanup
-• Choose where to save the processed files
+Store your encrypted files more securely on USB flash drives, memory cards, computers, or cloud storage services.
 
-⸻
+🖋 PASSWORDS
 
-🗑️ SECURE FILE DELETION
+The security of your files depends directly on the strength of the password you use. Create strong passwords and keep them in a safe place.
 
-Deleting a file normally leaves its data recoverable. The secure deletion feature performs an overwrite procedure before removing the file:
+⚠️ If you forget or lose your password, it will not be possible to regain access to the encrypted files, which may result in the permanent loss of your data.
 
-• Overwrite-before-delete procedure with status tracking
-• Operation history with a unique Report ID per operation
-• Detailed PDF reports you can export
+For greater convenience during operations, the app also supports biometric authentication.
 
-⸻
+🫆 BIOMETRICS
 
-✅ SHA-256 HASH VERIFICATION
+• Use biometric authentication instead of entering your password during operations.
 
-Check that a file has not been altered or corrupted:
+You can register a default password, stored securely on the device, and use it through biometric authentication. The password can also be entered manually whenever necessary.
 
-• Calculate SHA-256 hashes of any file
-• Compare hashes to verify integrity
-• Ideal for validating backups and downloads
+This feature was designed to provide greater convenience without requiring you to enter your password during every operation.
 
-⸻
+✅PERMISSIONS
 
-🔧 INTEGRATED HEX EDITOR
+The app does not use any type of intrusive permissions, prioritizing your privacy as much as possible.
 
-Inspect and edit files at the byte level, powered by the BinEd hex editor (Apache-2.0, © ExBin Project):
+✨ EXTRA FEATURES
 
-• View binary file contents in hexadecimal
-• Edit and save binary files
-• A handy tool for developers and security enthusiasts
+In addition to file encryption, S File Encryptor offers other security and privacy tools:
 
-⸻
+🏷️ REMOVE METADATA
 
-📖 OPEN FORMAT — NO LOCK-IN
+Metadata is information stored within files that may reveal additional data, such as location information in photographs or author information in PDFs and text documents.
 
-Your files belong to you. S-File-Encryptor uses a fully documented, open file format — not a proprietary one:
+• This feature creates a copy of the file while removing a large portion of the metadata present.
 
-• FORMAT_SPECIFICATION.md describes the complete binary format, so anyone can audit it or build compatible tools
-• A standalone, cross-platform Python decryptor (sfe_decrypt.py) can decrypt any .aes file without the app
-• Stream large files; output is only released after authentication succeeds
+🗑️ SECURE DELETE
 
-⸻
+Files deleted through conventional methods may remain on storage and, depending on the device and file system, may be recoverable using specialized tools.
 
-🛡️ PRIVACY FIRST
+• The Secure Delete feature overwrites the file before deleting it, reducing the chances of conventional recovery.
 
-• Everything runs locally on your device — no internet permission required for core operations, no analytics, no ads, no trackers
-• Derived keys are ephemeral: they exist only during an operation and buffers are zeroed afterwards
-• Key material is protected by the Android Keystore
+However, traces may remain depending on the type of storage and how the device operates.
 
-⸻
+🔗 HASH VERIFICATION
 
-🌐 LANGUAGES
+Each file contains a sequence of data that can be used to verify its integrity.
 
-English and Portuguese (Brazil) — automatic according to your device settings.
+• Hash Verification uses SHA-256 to calculate and compare file hashes, allowing you to verify whether the content has remained unchanged and also compare files.
 
-⸻
+📝 HEX EDITOR
 
-🔐 Why S-File-Encryptor?
+A hexadecimal editor based on the open-source BinEd project.
 
-Because sensitive files deserve real protection without giving them to anyone. Whether it's personal documents, photos, work files or backups, S-File-Encryptor keeps them yours — encrypted, cleaned of hidden data, and verifiably intact.
+• Allows you to directly view and edit the bytes of a file.
 
-Open source under the MIT license. Source code: https://github.com/LukeSsnake/S-File-Encryptor
+It can be used for data inspection and, in some cases, to assist in attempting to recover corrupted files.
+
+📱🔐 SECURITY AND PRIVACY
+
+S File Encryptor brings together encryption, file protection, integrity verification, and privacy tools in a single application.
+
+Developed as free and open-source software.
+
+🔎 OPEN SOURCE
+
+S File Encryptor is an open-source project. View the source code and follow the development on GitHub:
+
+https://github.com/LukeSsnake/S-File-Encryptor
+
+🛡️ YOUR FILES. YOUR PASSWORD. YOUR CONTROL.
+
+Don't rely solely on where your files are stored. Encrypt your files before storing or sharing them.
+
+Privacy is not a privilege. It is a right.
