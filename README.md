@@ -220,8 +220,9 @@ If you find S-File-Encryptor useful and would like to support its continued deve
   <img src="assets/1c204507-d124-4b34-878b-96c39c9bb3f8.png" alt="Buy Me a Coffee" height="50">
 </a>
 
-
-[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/LukeSsnake)
+<a href="https://github.com/sponsors/LukeSsnake">
+  <img src="assets/sponsors.png" alt="Sponsor" height="32">
+</a>
 
 Your support helps maintain and improve the project. Thank you!
 
