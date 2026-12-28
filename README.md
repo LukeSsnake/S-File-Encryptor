@@ -12,6 +12,8 @@ All file operations are performed locally on the device.
 
 <img width="1080" height="2400" alt="Screensho" src="https://github.com/user-attachments/assets/530ce4a6-9ee7-4993-9649-c1d754b13c0c" />
 
+---
+
 <img width="1080" height="2400" alt="Screenshot_2026-11-15-04-49-28-782_com lukestudio fileencryptor2" src="https://github.com/user-attachments/assets/69307039-de62-4ebe-be2a-8015398c8977" />
 
 ## Download
@@ -217,6 +219,7 @@ To build the application from the command line:
 If you find S-File-Encryptor useful and would like to support its continued development, you can make a voluntary donation through the following platforms:
 
 ---
+<center>
 
 <a href="https://buymeacoffee.com/lukess">
   <img src="assets/1c204507-d124-4b34-878b-96c39c9bb3f8.png" alt="Buy Me a Coffee" height="50">
@@ -228,6 +231,7 @@ If you find S-File-Encryptor useful and would like to support its continued deve
   <img src="assets/sponsors.png" alt="Sponsor" height="70">
 </a>
 
+</center>
 ---
 
 Your support helps maintain and improve the project. Thank you!
