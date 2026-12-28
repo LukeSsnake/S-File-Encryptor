@@ -219,7 +219,6 @@ To build the application from the command line:
 If you find S-File-Encryptor useful and would like to support its continued development, you can make a voluntary donation through the following platforms:
 
 ---
-<center>
 
 <a href="https://buymeacoffee.com/lukess">
   <img src="assets/1c204507-d124-4b34-878b-96c39c9bb3f8.png" alt="Buy Me a Coffee" height="50">
@@ -231,7 +230,6 @@ If you find S-File-Encryptor useful and would like to support its continued deve
   <img src="assets/sponsors.png" alt="Sponsor" height="70">
 </a>
 
-</center>
 ---
 
 Your support helps maintain and improve the project. Thank you!
