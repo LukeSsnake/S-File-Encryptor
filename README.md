@@ -216,7 +216,10 @@ To build the application from the command line:
 
 If you find S-File-Encryptor useful and would like to support its continued development, you can make a voluntary donation through the following platforms:
 
-- ☕ [Buy Me a Coffee](https://buymeacoffee.com/lukess)
+<a href="https://buymeacoffee.com/lukess">
+  <img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=&slug=lukess&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" alt="Buy Me a Coffee">
+</a>
+
 - 💖 [GitHub Sponsors](https://github.com/sponsors/LukeSsnake)
 
 Your support helps maintain and improve the project. Thank you!
